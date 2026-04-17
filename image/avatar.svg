@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+
+  <!-- ── Background ── -->
+  <rect width="400" height="400" fill="#a8e6cf"/>
+
+  <!-- ── Body / Hoodie ── -->
+  <!-- Hoodie shadow -->
+  <path d="M 58 388 L 58 288 Q 60 248 102 232 L 144 218 L 200 275 L 256 218 L 298 232 Q 340 248 342 288 L 342 388 Z" fill="#000"/>
+  <!-- Hoodie fill -->
+  <path d="M 52 380 L 52 280 Q 54 240 96 224 L 138 210 L 194 267 L 250 210 L 292 224 Q 334 240 336 280 L 336 380 Z" fill="#66d9ef" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Center seam / kangaroo pocket -->
+  <path d="M 194 267 L 194 340" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 152 330 Q 194 316 236 330 L 236 380 L 152 380 Z" fill="#55c8df" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Hood outline behind head -->
+  <path d="M 138 210 Q 194 195 250 210" fill="none" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Neck shadow -->
+  <rect x="174" y="208" width="44" height="32" rx="4" fill="#000"/>
+  <!-- Neck -->
+  <rect x="170" y="204" width="44" height="32" rx="4" fill="#ffd93d" stroke="#000" stroke-width="4"/>
+
+  <!-- ── Head shadow ── -->
+  <ellipse cx="202" cy="144" rx="86" ry="88" fill="#000"/>
+
+  <!-- ── Head ── -->
+  <ellipse cx="196" cy="138" rx="86" ry="88" fill="#ffd93d" stroke="#000" stroke-width="5.5"/>
+
+  <!-- ── Hair (flat-top) ── -->
+  <path d="M 112 120 Q 114 54 196 52 Q 278 54 280 120 L 268 106 Q 256 68 196 68 Q 136 68 124 106 Z" fill="#1a1a1a" stroke="#000" stroke-width="3"/>
+
+  <!-- ── Glasses ── -->
+  <!-- Frames -->
+  <rect x="141" y="118" width="42" height="32" rx="9" fill="rgba(200,240,255,0.35)" stroke="#000" stroke-width="5"/>
+  <rect x="193" y="118" width="42" height="32" rx="9" fill="rgba(200,240,255,0.35)" stroke="#000" stroke-width="5"/>
+  <!-- Bridge -->
+  <line x1="183" y1="134" x2="193" y2="134" stroke="#000" stroke-width="4.5"/>
+  <!-- Arms -->
+  <line x1="110" y1="134" x2="141" y2="134" stroke="#000" stroke-width="4"/>
+  <line x1="235" y1="134" x2="268" y2="134" stroke="#000" stroke-width="4"/>
+
+  <!-- ── Eyes ── -->
+  <circle cx="162" cy="134" r="10" fill="#1a1a1a"/>
+  <circle cx="165" cy="131" r="3.5" fill="#ffffff"/>
+  <circle cx="214" cy="134" r="10" fill="#1a1a1a"/>
+  <circle cx="217" cy="131" r="3.5" fill="#ffffff"/>
+
+  <!-- ── Eyebrows ── -->
+  <path d="M 144 110 Q 162 103 180 110" stroke="#1a1a1a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M 196 110 Q 214 103 232 110" stroke="#1a1a1a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+
+  <!-- ── Nose ── -->
+  <path d="M 196 148 L 188 167 Q 196 173 204 167" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ── Smile ── -->
+  <path d="M 172 186 Q 196 206 220 186" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- ── Blush ── -->
+  <ellipse cx="148" cy="178" rx="16" ry="10" fill="#ff6b9d" opacity="0.4"/>
+  <ellipse cx="244" cy="178" rx="16" ry="10" fill="#ff6b9d" opacity="0.4"/>
+
+  <!-- ── Ears ── -->
+  <ellipse cx="110" cy="142" rx="14" ry="18" fill="#ffd93d" stroke="#000" stroke-width="4"/>
+  <ellipse cx="282" cy="142" rx="14" ry="18" fill="#ffd93d" stroke="#000" stroke-width="4"/>
+
+  <!-- ── AI Chip badge (pocket) ── -->
+  <rect x="168" y="344" width="52" height="30" rx="6" fill="#ff6b9d" stroke="#000" stroke-width="3.5"/>
+  <text x="194" y="365" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900" font-size="15" fill="#000" letter-spacing="1">AI</text>
+  <!-- Chip pins top -->
+  <line x1="175" y1="344" x2="175" y2="337" stroke="#000" stroke-width="2.5"/>
+  <line x1="185" y1="344" x2="185" y2="337" stroke="#000" stroke-width="2.5"/>
+  <line x1="195" y1="344" x2="195" y2="337" stroke="#000" stroke-width="2.5"/>
+  <line x1="205" y1="344" x2="205" y2="337" stroke="#000" stroke-width="2.5"/>
+  <!-- Chip pins bottom -->
+  <line x1="175" y1="374" x2="175" y2="381" stroke="#000" stroke-width="2.5"/>
+  <line x1="185" y1="374" x2="185" y2="381" stroke="#000" stroke-width="2.5"/>
+  <line x1="195" y1="374" x2="195" y2="381" stroke="#000" stroke-width="2.5"/>
+  <line x1="205" y1="374" x2="205" y2="381" stroke="#000" stroke-width="2.5"/>
+
+</svg>
